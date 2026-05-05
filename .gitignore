@@ -1,0 +1,10 @@
+venv/
+venv_pandas/
+venv_polars/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/output_*.csv
+CLAUDE.md
+process_personal.md
+.claude/
